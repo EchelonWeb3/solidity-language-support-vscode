@@ -1,0 +1,27 @@
+{
+  "Solidity Function": {
+    "prefix": "solfunc",
+    "body": [
+      "function ${1:functionName}(${2:parameters}) public ${3:returns} {",
+      "    ${0}",
+      "}"
+    ],
+    "description": "Create a Solidity function"
+  },
+  "Solidity Contract": {
+    "prefix": "solcontract",
+    "body": [
+      "contract ${1:ContractName} {",
+      "    ${0}",
+      "}"
+    ],
+    "description": "Create a Solidity contract"
+  },
+  "Solidity Event": {
+    "prefix": "solevent",
+    "body": [
+      "event ${1:EventName}(${2:parameters});"
+    ],
+    "description": "Create a Solidity event"
+  }
+}

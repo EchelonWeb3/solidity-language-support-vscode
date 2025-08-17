@@ -1,0 +1,32 @@
+{
+  "name": "solidity-language-support",
+  "displayName": "Solidity Language - Compiler & Snippets",
+  "description": "Comprehensive Solidity language support: syntax highlighting, code completion, linting, snippets, and error diagnostics.",
+  "version": "1.0.0",
+  "icon": "icon.png",
+  "author": "EchelonStudios",
+  "publisher": "EchelonStudios",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "solidity",
+      "aliases": ["Solidity", "sol"],
+      "extensions": [".sol"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "solidity",
+      "scopeName": "source.solidity",
+      "path": "./syntaxes/javascript.tmLanguage.json"
+    }],
+    "snippets": [{
+      "language": "solidity",
+      "path": "./snippets/solidity.json"
+    }]
+  }
+}
